@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 246" width="1120" height="246" role="img" aria-labelledby="title desc">
+  <title id="title">Specter Investigation</title>
+  <desc id="desc">A mint-green eye made of dots looks across a dark field of signals.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".25">
+      <stop stop-color="#0b1f25"/><stop offset="1" stop-color="#061115"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#48ffdc" stop-opacity=".25"/><stop offset="1" stop-color="#0c3f42" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="depth">
+      <stop stop-color="#08302f"/><stop offset=".46" stop-color="#a1ffec"/>
+      <stop offset=".56" stop-color="#4fc5ac"/><stop offset="1" stop-color="#236269"/>
+    </radialGradient>
+    <pattern id="mesh" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".85" fill="#8ce6db" opacity=".2"/>
+    </pattern>
+    <pattern id="pixels" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(36)">
+      <circle cx="2.5" cy="2.5" r="1.9" fill="#fff"/>
+    </pattern>
+    <mask id="dots"><rect width="1120" height="246" fill="url(#pixels)"/></mask>
+    <clipPath id="lid"><path d="M635 123Q804 -27 973 123Q804 273 635 123Z"/></clipPath>
+    <path id="wave" d="M390 165C555 207 652 -17 804 64S1012 225 1150 58" fill="none" stroke="#50d3bf" stroke-width="1.7" stroke-dasharray="1.2 6"/>
+    <g id="rays" stroke="#ccfff3" stroke-width="1.35">
+      <path d="M0 -30V-66M3 -42L4 -60M6 -34L10 -65M10 -40L13 -55M12 -32L21 -60M17 -36L25 -54M23 -40L33 -57"/>
+    </g>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        #iris { animation: look 8s ease-in-out infinite }
+        @keyframes look { 0%,27%,83%,100% { transform:translateX(0) } 32%,51% { transform:translateX(-22px) } 56%,78% { transform:translateX(13px) } }
+      }
+    </style>
+  </defs>
+  <rect width="1120" height="246" rx="16" fill="url(#night)"/>
+  <rect width="1120" height="246" rx="16" fill="url(#mesh)"/>
+  <ellipse cx="804" cy="123" rx="340" ry="223" fill="url(#glow)"/>
+  <g opacity=".32">
+    <use href="#wave" transform="translate(0 -24)"/>
+    <use href="#wave" transform="translate(0 -19)"/>
+    <use href="#wave" transform="translate(0 -14)"/>
+    <use href="#wave" transform="translate(0 -9)"/>
+    <use href="#wave" transform="translate(0 -4)"/>
+    <use href="#wave" transform="translate(0 1)"/>
+    <use href="#wave" transform="translate(0 6)"/>
+    <use href="#wave" transform="translate(0 11)"/>
+    <use href="#wave" transform="translate(0 16)"/>
+    <use href="#wave" transform="translate(0 21)"/>
+    <use href="#wave" transform="translate(0 26)"/>
+    <use href="#wave" transform="translate(0 31)"/>
+    <use href="#wave" transform="translate(0 36)"/>
+  </g>
+  <g fill="none" stroke="#64cfbf">
+    <path d="M606 123H1002M804 18V228" opacity=".36"/>
+    <circle cx="804" cy="123" r="98" stroke-dasharray="1 6" opacity=".55"/>
+    <path d="M658 65H637V86M950 65H971V86M658 181H637V160M950 181H971V160" opacity=".65"/>
+  </g>
+  <g clip-path="url(#lid)">
+    <path fill="url(#depth)" d="M634 47H974V199H634Z" mask="url(#dots)"/>
+    <g id="iris">
+      <g transform="translate(804 123)">
+        <circle r="69" fill="#0d3539" stroke="#99fce2" stroke-width="2"/>
+        <circle r="57" fill="none" stroke="#4ecfb1" stroke-width="20" stroke-dasharray="2 2.5"/>
+        <use href="#rays" transform="rotate(0)" opacity="0.96"/>
+        <use href="#rays" transform="rotate(30)" opacity="0.78"/>
+        <use href="#rays" transform="rotate(60)" opacity="0.91"/>
+        <use href="#rays" transform="rotate(90)" opacity="0.96"/>
+        <use href="#rays" transform="rotate(120)" opacity="0.78"/>
+        <use href="#rays" transform="rotate(150)" opacity="0.91"/>
+        <use href="#rays" transform="rotate(180)" opacity="0.96"/>
+        <use href="#rays" transform="rotate(210)" opacity="0.78"/>
+        <use href="#rays" transform="rotate(240)" opacity="0.91"/>
+        <use href="#rays" transform="rotate(270)" opacity="0.96"/>
+        <use href="#rays" transform="rotate(300)" opacity="0.78"/>
+        <use href="#rays" transform="rotate(330)" opacity="0.91"/>
+        <circle r="34" fill="none" stroke="#84fadb" stroke-width="7" stroke-dasharray="2 4"/>
+        <circle r="28" fill="#041418" stroke="#97ffe1" stroke-width="2"/>
+        <circle cx="-15" cy="-19" r="7" fill="#e3fff3"/>
+      </g>
+    </g>
+  </g>
+  <path d="M635 123Q804 -27 973 123Q804 273 635 123Z" fill="none" stroke="#82e5cf" stroke-width="2" stroke-dasharray="2 4"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="57" y="132" fill="#effffc" font-size="80" font-weight="bold" letter-spacing="5">SPECTER</text>
+    <text x="63" y="177" fill="#85e4d0" font-size="20" letter-spacing="10">INVESTIGATION</text>
+  </g>
+</svg>

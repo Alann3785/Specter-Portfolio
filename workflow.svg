@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="358" viewBox="0 0 1120 358" role="img" aria-labelledby="title desc">
+  <title id="title">Specter workspace concept</title>
+  <desc id="desc">A fictional workspace with projects Atlas, Tide and Lumen, a review inbox and a calendar.</desc>
+  <rect width="1120" height="358" rx="16" fill="#0a1b21"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#edf9f8">
+    <text x="42" y="55" font-weight="bold" font-size="29">Research desk</text>
+    <text x="1078" y="53" text-anchor="end" font-size="17" fill="#94c9c5" letter-spacing="2">SAMPLE DATA</text>
+    <path d="M0 83H1120M276 83V358" stroke="#28454b"/>
+    <rect x="23" y="109" width="227" height="54" rx="8" fill="#183e42"/>
+    <g font-size="23">
+      <g fill="none" stroke-width="2" stroke-linejoin="round">
+        <path d="M43 128h9l4 4h11v13H43Z" stroke="#86ead6"/>
+        <path d="M43 198l4 -15h16l4 15v5H43Zm0 -4h8l2 3h4l2 -3h8" stroke="#9fb9bf"/>
+        <path d="M44 240h22v20H44Zm0 6h22m-17 -10v8m12 -8v8" stroke="#9fb9bf"/>
+      </g>
+      <text x="86" y="144" fill="#86ead6" font-weight="bold">Projects</text>
+      <text x="86" y="201" fill="#c0d3d6">Inbox</text>
+      <text x="86" y="258" fill="#c0d3d6">Calendar</text>
+    </g>
+    <g fill="#9abac0" font-size="18" letter-spacing="2">
+      <text x="317" y="131">PROJECT</text>
+      <text x="640" y="131">NOTES</text>
+      <text x="836" y="131">INBOX</text>
+    </g>
+    <path d="M317 151H1078M317 213H1078M317 275H1078" stroke="#28454b"/>
+    <g stroke-width="2" fill="none">
+      <path d="M318 191l11 -20 11 20Z" stroke="#85e4d0"/>
+      <path d="M317 241q6 -6 12 0t12 0m-24 7q6 -6 12 0t12 0" stroke="#97bcec"/>
+      <circle cx="329" cy="306" r="10" stroke="#ffcf8a"/>
+    </g>
+    <g font-size="24" font-weight="bold">
+      <text x="362" y="190">Atlas</text>
+      <text x="362" y="252">Tide</text>
+      <text x="362" y="314">Lumen</text>
+    </g>
+    <g fill="#c0d3d6" font-size="22">
+      <text x="640" y="190">12</text><text x="640" y="252">8</text><text x="640" y="314">5</text>
+      <text x="836" y="190" fill="#86ead6">2 updates</text>
+      <text x="836" y="252">Up to date</text>
+      <text x="836" y="314" fill="#86ead6">1 update</text>
+    </g>
+  </g>
+</svg>
